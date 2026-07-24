@@ -114,7 +114,7 @@ WestWild-CTF-Machine/
 
 ## Author
 
-**Name:** Sudipta Maity
+**Name:** Vandana N
 
 **Program:** Master of Computer Application (MCA)
 
